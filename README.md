@@ -1,7 +1,6 @@
 <div align="center">
 
 # DATA, CODE & CURIOSITY.
-### Turning raw data into something people can use.
 
 <p align="center">
 I'm <strong>Batuhan Karaköy</strong>, a <strong>Management Information Systems graduate</strong> interested in data analysis, visualization, web and software development. I enjoy solving real-world problems with technology, from forecasting stock prices to building the tools I wish I had.
