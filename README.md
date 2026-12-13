@@ -1,39 +1,49 @@
-<h1 align="left">Hey 👋 I'm Batuhan Karaköy!</h1>
+<div align="center">
 
-###
+# DATA, CODE & CURIOSITY.
+### Turning raw data into something people can use.
 
-<h3 align="left">Glad to see you here!</h3>
+<p align="center">
+I'm <strong>Batuhan Karaköy</strong>, a <strong>Management Information Systems graduate</strong> interested in data analysis, visualization, web and software development. I enjoy solving real-world problems with technology, from forecasting stock prices to building the tools I wish I had.
+</p>
 
-###
+---
 
-<p align="left">I'm a Management Information Systems graduate. I'm currently 23 years old. I have a strong interest in data analysis, data visualization, web development, and software development. I enjoy solving real-world problems through technology. I'm passionate about deriving meaningful insights from data and building data-driven solutions. Currently expanding my skills in data visualization and analysis to apply my skills in real-world projects.</p>
+### SKILLSET
 
-###
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=r,py,c,cpp,cs,dotnet,html,css,js,bootstrap,mysql,git&theme=dark&perline=6" alt="My Skills" />
+  </a>
+</p>
 
-<h2 align="left">My Skillset</h2>
+---
 
-###
+### FEATURED PROJECTS
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+#### [[01] MISDATA: STOCK MARKET DATA PIPELINE](https://github.com/Archevea/MISdata)
+`R` `ARIMA` `Time-Series` `Team Project`
+
+An end-to-end R package that fetches index constituents and price history, cleans and aggregates the data, runs exploratory analysis and produces ARIMA forecasts with confidence bands.
+
+#### [[02] CLASSROOM RESERVATION SYSTEM](https://github.com/Archevea/CENG-382-Term-Project)
+`C#` `.NET` `Web Development`
+
+A web-based reservation system where instructors request classrooms through a calendar and administrators approve them, with public holidays blocked automatically.
+
+#### [[03] YOUTUBE DOWNLOADER](https://github.com/Archevea/YT-Downloader)
+`Python` `yt-dlp` `CLI`
+
+A simple terminal tool that lists the qualities actually available for a video and downloads up to 4K/60fps or MP3, with no manual ffmpeg installation.
+
+#### [[04] CONSOLE CHESS](https://github.com/Archevea/Cpp-Console-Chess-Game)
+`C++` `OOP`
+
+A chess game played in the terminal, built with object-oriented design: each piece has its own class and movement logic.
+
+#### [[05] NKE STOCK ANALYSIS](https://github.com/Archevea/MIS-306-Project)
+`R` `Forecasting` `quantmod` `Team Project`
+
+A group competition project for a data analysis and forecasting course, analyzing Nike's stock data.
+
 </div>
