@@ -3,7 +3,7 @@
 # DATA, CODE & CURIOSITY.
 
 <p align="center">
-I'm <strong>Batuhan Karaköy</strong>, a <strong>Management Information Systems graduate</strong> interested in data analysis, visualization, web and software development. I enjoy solving real-world problems with technology, from forecasting stock prices to building the tools I wish I had.
+I'm <strong>Batuhan Karaköy</strong>, a <strong>Management Information Systems graduate</strong> interested in data analysis, visualization, web and software development. I enjoy solving real-world problems with technology, building the tools I wish I had.
 </p>
 
 ---
