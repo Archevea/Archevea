@@ -1,48 +1,58 @@
 <div align="center">
 
-# DATA, CODE & CURIOSITY.
+# Hey, I'm Batuhan.
 
-<p align="center">
-I'm <strong>Batuhan Karaköy</strong>, a <strong>Management Information Systems graduate</strong> interested in data analysis, visualization, web and software development. I enjoy solving real-world problems with technology, building the tools I wish I had.
-</p>
+**Exploring data. Writing code. Building things I find useful.**
 
----
+<a href="https://batuhankarakoy.pages.dev/">Personal website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/batuhankarakoy/">LinkedIn</a>
 
-### SKILLSET
+</div>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=r,py,c,cpp,cs,dotnet,html,css,js,bootstrap,mysql,git&theme=dark&perline=6" alt="My Skills" />
+## A little about me
+
+I got into programming in high school because I wanted to make mods for the games I played. That curiosity led me to study Management Information Systems at Çankaya University, where I discovered another interest of mine: data analysis.
+
+I'm now an MIS graduate who enjoys figuring out how things work, experimenting with data and building tools I'd actually use. I learn by trying things out, making mistakes and improving along the way.
+
+Outside of my projects, I still enjoy gaming and keeping up with what's new in software and hardware.
+
+## Projects I've enjoyed building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MISDataGit/MISdata">MISdata</a></h3>
+      <a href="https://github.com/MISDataGit/MISdata">
+        <img src="https://raw.githubusercontent.com/MISDataGit/MISdata/main/man/figures/README-apple-forecast.png" alt="MISdata Apple stock price forecast" width="100%">
+      </a>
+      <p>An R package I co-developed with two classmates to make stock market data easier to collect, explore and forecast. Our graduation project, now available as an open-source package.</p>
+      <code>R</code> <code>Time series</code> <code>ARIMA</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Archevea/CENG-382-Term-Project">Classroom Reservation System</a></h3>
+      <a href="https://github.com/Archevea/CENG-382-Term-Project">
+        <img src="https://github.com/user-attachments/assets/112538f6-a9ae-4bad-8759-8e6333471878" alt="Classroom reservation calendar" width="100%">
+      </a>
+      <p>A solo web project built around a simple problem: finding an available classroom. Instructors request rooms through a calendar, and administrators manage and approve bookings.</p>
+      <code>C#</code> <code>ASP.NET Core</code> <code>SQL Server</code>
+    </td>
+  </tr>
+</table>
+
+### A few more projects
+
+| Project | What it's about |
+| --- | --- |
+| [YouTube Downloader](https://github.com/Archevea/YT-Downloader) | A small Python command-line utility with quality selection and automatic ffmpeg setup. |
+| [Console Chess](https://github.com/Archevea/Cpp-Console-Chess-Game) | A terminal chess game built with a team to explore object-oriented design in C++. |
+| [Nike Stock Analysis](https://github.com/Archevea/MIS-306-Project) | A team project exploring stock price patterns, time series and ARIMA forecasting in R. |
+
+[See all my projects on my website](https://batuhankarakoy.pages.dev/projects/)
+
+## My toolbox
+
+<div align="center">
+  <a href="https://skillicons.dev/">
+    <img src="https://skillicons.dev/icons?i=r,py,postgres,mysql,c,cpp,cs,dotnet,html,css,js,bootstrap,git,docker&perline=7&theme=dark" alt="R, Python, PostgreSQL, MySQL, C, C++, C#, .NET, HTML, CSS, JavaScript, Bootstrap, Git and Docker" />
   </a>
-</p>
-
----
-
-### FEATURED PROJECTS
-
-#### [[01] MISDATA: STOCK MARKET DATA PIPELINE](https://github.com/Archevea/MISdata)
-`R` `ARIMA` `Time-Series` `Team Project`
-
-An end-to-end R package that fetches index constituents and price history, cleans and aggregates the data, runs exploratory analysis and produces ARIMA forecasts with confidence bands.
-
-#### [[02] CLASSROOM RESERVATION SYSTEM](https://github.com/Archevea/CENG-382-Term-Project)
-`C#` `.NET` `Web Development`
-
-A web-based reservation system where instructors request classrooms through a calendar and administrators approve them, with public holidays blocked automatically.
-
-#### [[03] YOUTUBE DOWNLOADER](https://github.com/Archevea/YT-Downloader)
-`Python` `yt-dlp` `CLI`
-
-A simple terminal tool that lists the qualities actually available for a video and downloads up to 4K/60fps or MP3, with no manual ffmpeg installation.
-
-#### [[04] CONSOLE CHESS](https://github.com/Archevea/Cpp-Console-Chess-Game)
-`C++` `OOP`
-
-A chess game played in the terminal, built with object-oriented design: each piece has its own class and movement logic.
-
-#### [[05] NKE STOCK ANALYSIS](https://github.com/Archevea/MIS-306-Project)
-`R` `Forecasting` `quantmod` `Team Project`
-
-A group competition project for a data analysis and forecasting course, analyzing Nike's stock data.
-
 </div>
