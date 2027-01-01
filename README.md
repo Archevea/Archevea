@@ -23,7 +23,7 @@ Outside of my projects, I still enjoy gaming and keeping up with what's new in s
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MISDataGit/MISdata">MISdata</a></h3>
       <a href="https://github.com/MISDataGit/MISdata">
-        <img src="https://raw.githubusercontent.com/MISDataGit/MISdata/main/man/figures/README-apple-forecast.png" alt="MISdata Apple stock price forecast" width="100%">
+        <img src="https://batuhankarakoy.pages.dev/_astro/forecast.IHACWcaB_Z1B8K89.webp" alt="MISdata Apple stock price forecast" width="100%">
       </a>
       <p>An R package I co-developed with two classmates to make stock market data easier to collect, explore and forecast. Our graduation project, now available as an open-source package.</p>
       <code>R</code> <code>Time series</code> <code>ARIMA</code>
@@ -31,7 +31,7 @@ Outside of my projects, I still enjoy gaming and keeping up with what's new in s
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Archevea/CENG-382-Term-Project">Classroom Reservation System</a></h3>
       <a href="https://github.com/Archevea/CENG-382-Term-Project">
-        <img src="https://github.com/user-attachments/assets/112538f6-a9ae-4bad-8759-8e6333471878" alt="Classroom reservation calendar" width="100%">
+        <img src="https://batuhankarakoy.pages.dev/_astro/calendar.Dz6DC9JC_1VYhkG.webp" alt="Classroom reservation calendar" width="100%">
       </a>
       <p>A solo web project built around a simple problem: finding an available classroom. Instructors request rooms through a calendar, and administrators manage and approve bookings.</p>
       <code>C#</code> <code>ASP.NET Core</code> <code>SQL Server</code>
@@ -53,6 +53,6 @@ Outside of my projects, I still enjoy gaming and keeping up with what's new in s
 
 <div align="center">
   <a href="https://skillicons.dev/">
-    <img src="https://skillicons.dev/icons?i=r,py,postgres,mysql,c,cpp,cs,dotnet,html,css,js,bootstrap,git,docker&perline=7&theme=dark" alt="R, Python, PostgreSQL, MySQL, C, C++, C#, .NET, HTML, CSS, JavaScript, Bootstrap, Git and Docker" />
+    <img src="https://skillicons.dev/icons?i=r,py,postgres,mysql,c,cpp,cs,dotnet,html,css,js,bootstrap,git,docker&perline=14&theme=dark" width="760" alt="R, Python, PostgreSQL, MySQL, C, C++, C#, .NET, HTML, CSS, JavaScript, Bootstrap, Git and Docker" />
   </a>
 </div>
