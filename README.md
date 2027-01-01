@@ -47,8 +47,6 @@ Outside of my projects, I still enjoy gaming and keeping up with what's new in s
 | [Console Chess](https://github.com/Archevea/Cpp-Console-Chess-Game) | A terminal chess game built with a team to explore object-oriented design in C++. |
 | [Nike Stock Analysis](https://github.com/Archevea/MIS-306-Project) | A team project exploring stock price patterns, time series and ARIMA forecasting in R. |
 
-[See all my projects on my website](https://batuhankarakoy.pages.dev/projects/)
-
 ## My toolbox
 
 <div align="center">
