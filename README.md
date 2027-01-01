@@ -4,7 +4,14 @@
 
 **Exploring data. Writing code. Building things I find useful.**
 
-<a href="https://batuhankarakoy.pages.dev/">Personal website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/batuhankarakoy/">LinkedIn</a>
+<p align="center">
+  <a href="https://batuhankarakoy.pages.dev/">
+    <img src="https://img.shields.io/badge/Website-batuhankarakoy.pages.dev-E1306C?style=for-the-badge" alt="Website">
+  </a>
+  <a href="https://www.linkedin.com/in/batuhankarakoy/">
+    <img src="https://img.shields.io/badge/LinkedIn-Batuhan%20Karaköy-0A66C2?style=for-the-badge" alt="LinkedIn">
+  </a>
+</p>
 
 </div>
 
